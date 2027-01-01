@@ -1,0 +1,468 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Roch | Minecraft Mods, PC Tools &amp; Videos</title>
+  <meta name="description" content="Get Roch Kaiju and Roch Titans for Minecraft, find PC tuning and monitoring tools, and follow Roch Dev and Mateo PC Tech.">
+  <meta name="theme-color" content="#f8f8f9">
+  <meta property="og:title" content="Roch | Minecraft Mods, PC Tools &amp; Videos">
+  <meta property="og:description" content="Get Roch Kaiju and Roch Titans for Minecraft, find PC tuning and monitoring tools, and follow Roch Dev and Mateo PC Tech.">
+  <link rel="icon" href="assets/roch.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/kaiju-hero.webp" as="image" fetchpriority="high">
+  <link rel="stylesheet" href="styles.css">
+  <script src="theme.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body id="home">
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="topbar">
+  <div class="wrap bar">
+    <a class="brand" href="index.html" aria-label="Roch home"><img src="assets/roch.svg" width="42" height="35" alt="">ROCH</a>
+    <nav id="navigation" aria-label="Main">
+      <a href="#home" aria-current="page">Home</a>
+<a href="#minecraft" >Minecraft</a>
+<a href="#tools" >PC Tools</a>
+<a href="#youtube" >YouTube</a>
+<a href="#community" >Community</a>
+    </nav>
+    <div class="bar-actions">
+      <div class="socials"><a class="social" href="https://x.com/1xroch" target="_blank" rel="noopener noreferrer" aria-label="X" title="X"><svg aria-hidden="true" class="icon brand-x" viewBox="0 0 24 24"><path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z" fill="currentColor" stroke="none"/></svg></a><a class="social" href="https://github.com/1xroch" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><svg aria-hidden="true" class="icon brand-github" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" fill="currentColor" stroke="none"/></svg></a><a class="social" href="https://www.curseforge.com/members/1xroch/projects" target="_blank" rel="noopener noreferrer" aria-label="CurseForge" title="CurseForge"><svg aria-hidden="true" class="icon brand-curseforge" viewBox="0 0 24 24"><path d="M18.326 9.2145S23.2261 8.4418 24 6.1882h-7.5066V4.4H0l2.0318 2.3576V9.173s5.1267-.2665 7.1098 1.2372c2.7146 2.516-3.053 5.917-3.053 5.917L5.0995 19.6c1.5465-1.4726 4.494-3.3775 9.8983-3.2857-2.0565.65-4.1245 1.6651-5.7344 3.2857h10.9248l-1.0288-3.2726s-7.918-4.6688-.8336-7.1127z" fill="currentColor" stroke="none"/></svg></a></div>
+      <button type="button" class="plain" id="theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode"><svg aria-hidden="true" class="icon sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" />  <path d="M12 2v2" />  <path d="M12 20v2" />  <path d="m4.93 4.93 1.41 1.41" />  <path d="m17.66 17.66 1.41 1.41" />  <path d="M2 12h2" />  <path d="M20 12h2" />  <path d="m6.34 17.66-1.41 1.41" />  <path d="m19.07 4.93-1.41 1.41" /></svg><svg aria-hidden="true" class="icon moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" /></svg></button>
+      <div class="dropdown">
+        <button type="button" class="discord-button" aria-expanded="false" aria-controls="servers" aria-label="Join Discord">
+          <svg aria-hidden="true" class="icon brand-discord" viewBox="0 0 24 24"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z" fill="currentColor" stroke="none"/></svg> <span><span>Join </span>Discord</span> <svg aria-hidden="true" class="icon chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" /></svg>
+        </button>
+        <div id="servers" hidden>
+          <a href="https://discord.com/invite/SbnpTT9veg" target="_blank" rel="noopener noreferrer"><img src="assets/dev.webp" alt="" width="34" height="34"><span>Roch Dev<small>Minecraft mods</small></span><svg aria-hidden="true" class="icon arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" />  <path d="M7 17 17 7" /></svg></a>
+<a href="https://discord.gg/hPze8rTxqJ" target="_blank" rel="noopener noreferrer"><img src="assets/tech.webp" alt="" width="34" height="34"><span>Mateo PC Tech<small>PC hardware</small></span><svg aria-hidden="true" class="icon arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" />  <path d="M7 17 17 7" /></svg></a>
+        </div>
+      </div>
+      <button class="plain hamburger" type="button" aria-controls="navigation" aria-label="Toggle navigation" aria-expanded="false"><svg aria-hidden="true" class="icon menu" viewBox="0 0 24 24"><path d="M4 5h16" />  <path d="M4 12h16" />  <path d="M4 19h16" /></svg><svg aria-hidden="true" class="icon x" viewBox="0 0 24 24"><path d="M18 6 6 18" />  <path d="m6 6 12 12" /></svg></button>
+    </div>
+  </div>
+</header>
+  <main id="main">
+<section class="hero" aria-label="Featured projects" aria-roledescription="carousel">
+  <div aria-live="polite">
+    <div class="slide kaiju" role="group" aria-label="1 of 3" aria-roledescription="slide" >
+      <img class="hero-art" src="assets/kaiju-hero.webp" fetchpriority="high" alt="Godzilla Earth and Shin Godzilla clash in the rain in Roch Kaiju">
+      <div class="wrap hero-inner">
+        <div class="intro">
+          <div class="kicker"><i aria-hidden="true"></i>Featured Mod</div>
+          <h1><span>Roch</span> <span>Kaiju</span></h1>
+          <p>Bring colossal monsters to Minecraft. Summon, ride, and battle kaiju in Java and Bedrock Edition.</p>
+          <div class="actions"><a class="btn primary" href="#roch-kaiju"><svg aria-hidden="true" class="icon download" viewBox="0 0 24 24"><path d="M12 15V3" />  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />  <path d="m7 10 5 5 5-5" /></svg> Download Mod</a>
+            <button class="btn ghost" type="button" data-video="rJRwQhiBSnM" data-title="Fable 5.2 Made a Godzilla Earth Mod in Minecraft"><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg> Watch Video</button></div>
+        </div>
+      </div>
+    </div>
+<div class="slide roch-viewer" role="group" aria-label="2 of 3" aria-roledescription="slide" hidden>
+      <img class="viewer-screen" src="assets/viewer-summary.webp" fetchpriority="low" alt="Roch Viewer Summary showing DDR4 memory timings and voltages on an Intel Z270 system">
+      <div class="wrap hero-inner">
+        <div class="intro">
+          <div class="kicker"><i aria-hidden="true"></i>Featured PC Tool</div>
+          <h1><span>Roch</span> <span>Viewer</span></h1>
+          <p>Check memory timings, motherboard voltages and live sensor readings on Windows and Linux.</p>
+          <div class="actions"><a class="btn primary" href="https://github.com/1xroch/Roch-Viewer/releases/latest" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="icon download" viewBox="0 0 24 24"><path d="M12 15V3" />  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />  <path d="m7 10 5 5 5-5" /></svg> Download</a>
+            <a class="btn ghost" href="#roch-viewer">View Details <svg aria-hidden="true" class="icon arrow-right" viewBox="0 0 24 24"><path d="M5 12h14" />  <path d="m12 5 7 7-7 7" /></svg></a></div>
+        </div>
+      </div>
+    </div>
+<div class="slide client" role="group" aria-label="3 of 3" aria-roledescription="slide" hidden>
+      <img class="hero-art" src="assets/client-hero.webp" fetchpriority="low" alt="">
+      <div class="wrap hero-inner">
+        <div class="intro">
+          <div class="kicker"><i aria-hidden="true"></i>Featured Project</div>
+          <h1><span>Roch</span> <span>Client</span></h1>
+          <p>Keep your Minecraft worlds separate, manage mods, and catch conflicts before you hit Play.</p>
+          <div class="actions"><a class="btn primary" href="#roch-client">View Client <svg aria-hidden="true" class="icon arrow-right" viewBox="0 0 24 24"><path d="M5 12h14" />  <path d="m12 5 7 7-7 7" /></svg></a>
+          <a class="btn ghost" href="#roch-loader"><svg aria-hidden="true" class="icon layers" viewBox="0 0 24 24"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z" />  <path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12" />  <path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17" /></svg> Mod Loader</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="wrap slider-nav">
+    <div class="indicators"><button data-slide="0" aria-label="Show Roch Kaiju" aria-pressed="true"></button>
+<button data-slide="1" aria-label="Show Roch Viewer" aria-pressed="false"></button>
+<button data-slide="2" aria-label="Show Roch Client" aria-pressed="false"></button></div>
+    <div class="arrows">
+      <button class="circle" data-step="-1" aria-label="Previous project"><svg aria-hidden="true" class="icon chevron-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6" /></svg></button>
+      <button class="circle" data-step="1" aria-label="Next project"><svg aria-hidden="true" class="icon chevron-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6" /></svg></button>
+    </div>
+  </div>
+</section>
+<section class="wrap block" id="minecraft">
+  <div class="heading"><h2><svg aria-hidden="true" class="icon box" viewBox="0 0 24 24"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" />  <path d="m3.3 7 8.7 5 8.7-5" />  <path d="M12 22V12" /></svg>Minecraft Projects</h2><a class="link" href="https://www.curseforge.com/members/1xroch/projects" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="icon brand-curseforge" viewBox="0 0 24 24"><path d="M18.326 9.2145S23.2261 8.4418 24 6.1882h-7.5066V4.4H0l2.0318 2.3576V9.173s5.1267-.2665 7.1098 1.2372c2.7146 2.516-3.053 5.917-3.053 5.917L5.0995 19.6c1.5465-1.4726 4.494-3.3775 9.8983-3.2857-2.0565.65-4.1245 1.6651-5.7344 3.2857h10.9248l-1.0288-3.2726s-7.918-4.6688-.8336-7.1127z" fill="currentColor" stroke="none"/></svg> <span>View on </span>CurseForge <svg aria-hidden="true" class="icon arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" />  <path d="M7 17 17 7" /></svg></a></div>
+  <div class="project-grid"><a href="#roch-kaiju" class="project card">
+    <div class="cover">
+      <img width="960" height="540" src="assets/kaiju.webp" alt="Godzilla Earth charging his blue dorsal plates in Minecraft">
+
+    </div>
+    <div class="card-body">
+      <h3>Roch Kaiju<svg aria-hidden="true" class="icon arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" />  <path d="M7 17 17 7" /></svg></h3>
+      <p>Summon giant monsters, ride them into battle or watch them tear through your world.</p>
+      <div class="platforms"><span>Java</span><span>Bedrock</span></div>
+    </div>
+  </a>
+<a href="#roch-titans" class="project card">
+    <div class="cover">
+      <img width="960" height="540" src="assets/titans.webp" alt="">
+
+    </div>
+    <div class="card-body">
+      <h3>Roch Titans<svg aria-hidden="true" class="icon arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" />  <path d="M7 17 17 7" /></svg></h3>
+      <p>Ride Kong, evolve SpaceGodzilla and unleash each titan’s signature attacks.</p>
+      <div class="platforms"><span>Java</span></div>
+    </div>
+  </a>
+<a href="#roch-loader" class="project card">
+    <div class="cover">
+      <img width="960" height="540" src="assets/loader.webp" alt="">
+      <span class="flag"><i></i>In development</span>
+    </div>
+    <div class="card-body">
+      <h3>Roch Mod Loader<svg aria-hidden="true" class="icon arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" />  <path d="M7 17 17 7" /></svg></h3>
+      <p>A Rust loader for running mods from different Minecraft ecosystems in one profile.</p>
+      <div class="platforms"><span>Mod loader</span><span>Windows x64</span></div>
+    </div>
+  </a>
+<a href="#roch-client" class="project card">
+    <div class="cover">
+      <img width="960" height="540" src="assets/client.webp" alt="">
+      <span class="flag"><i></i>In development</span>
+    </div>
+    <div class="card-body">
+      <h3>Roch Client<svg aria-hidden="true" class="icon arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" />  <path d="M7 17 17 7" /></svg></h3>
+      <p>A desktop launcher for managing Minecraft instances, mods and conflicts.</p>
+      <div class="platforms"><span>Desktop client</span><span>Windows x64</span></div>
+    </div>
+  </a></div>
+</section>
+<section class="wrap block" id="tools">
+  <div class="heading"><h2><svg aria-hidden="true" class="icon cpu" viewBox="0 0 24 24"><path d="M12 20v2" />  <path d="M12 2v2" />  <path d="M17 20v2" />  <path d="M17 2v2" />  <path d="M2 12h2" />  <path d="M2 17h2" />  <path d="M2 7h2" />  <path d="M20 12h2" />  <path d="M20 17h2" />  <path d="M20 7h2" />  <path d="M7 20v2" />  <path d="M7 2v2" />  <rect x="4" y="4" width="16" height="16" rx="2" />  <rect x="8" y="8" width="8" height="8" rx="1" /></svg>PC Tools</h2><a class="link" href="https://github.com/1xroch" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="icon brand-github" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" fill="currentColor" stroke="none"/></svg> <span>View on </span>GitHub <svg aria-hidden="true" class="icon arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" />  <path d="M7 17 17 7" /></svg></a></div>
+  <div class="filters" role="group" aria-label="Filter tools">
+    <button data-filter="" aria-pressed="true">All tools</button>
+<button data-filter="Tuning" aria-pressed="false">Tuning</button>
+<button data-filter="Monitoring" aria-pressed="false">Monitoring</button>
+<button data-filter="Testing" aria-pressed="false">Testing</button>
+<button data-filter="Firmware" aria-pressed="false">Firmware</button>
+  </div>
+  <div class="tool-grid"><a class="tool card" href="#roch-cpu" data-category="Tuning">
+    <div class="tool-head"><span class="tool-icon red"><svg aria-hidden="true" class="icon cpu" viewBox="0 0 24 24"><path d="M12 20v2" />  <path d="M12 2v2" />  <path d="M17 20v2" />  <path d="M17 2v2" />  <path d="M2 12h2" />  <path d="M2 17h2" />  <path d="M2 7h2" />  <path d="M20 12h2" />  <path d="M20 17h2" />  <path d="M20 7h2" />  <path d="M7 20v2" />  <path d="M7 2v2" />  <rect x="4" y="4" width="16" height="16" rx="2" />  <rect x="8" y="8" width="8" height="8" rx="1" /></svg></span><h3>Roch CPU</h3><svg aria-hidden="true" class="icon arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" />  <path d="M7 17 17 7" /></svg></div>
+    <p>Tune CPU ratios, voltages and power limits on Intel and AMD systems.</p>
+    <div class="tool-meta"><span>Windows & Linux</span><span>v1.1.0</span></div>
+  </a>
+<a class="tool card" href="#roch-gpu" data-category="Tuning">
+    <div class="tool-head"><span class="tool-icon teal"><svg aria-hidden="true" class="icon gpu" viewBox="0 0 24 24"><path d="M2 17h18a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H2" />  <path d="M2 21V3" />  <path d="M7 17v3a1 1 0 0 0 1 1h5a1 1 0 0 0 1-1v-3" />  <circle cx="16" cy="11" r="2" />  <circle cx="8" cy="11" r="2" /></svg></span><h3>Roch GPU</h3><svg aria-hidden="true" class="icon arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" />  <path d="M7 17 17 7" /></svg></div>
+    <p>Adjust GPU clocks and fan curves, save profiles and track temperatures.</p>
+    <div class="tool-meta"><span>Windows & Linux</span><span>v1.1.7</span></div>
+  </a>
+<a class="tool card" href="#roch-viewer" data-category="Monitoring">
+    <div class="tool-head"><span class="tool-icon violet"><svg aria-hidden="true" class="icon memory-stick" viewBox="0 0 24 24"><path d="M12 12v-2" />  <path d="M12 18v-2" />  <path d="M16 12v-2" />  <path d="M16 18v-2" />  <path d="M2 11h1.5" />  <path d="M20 18v-2" />  <path d="M20.5 11H22" />  <path d="M4 18v-2" />  <path d="M8 12v-2" />  <path d="M8 18v-2" />  <rect x="2" y="6" width="20" height="10" rx="2" /></svg></span><h3>Roch Viewer</h3><svg aria-hidden="true" class="icon arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" />  <path d="M7 17 17 7" /></svg></div>
+    <p>Inspect memory timings, training data and motherboard voltages.</p>
+    <div class="tool-meta"><span>Windows & Linux</span><span>v1.2.2</span></div>
+  </a>
+<a class="tool card" href="#roch-monitor" data-category="Monitoring">
+    <div class="tool-head"><span class="tool-icon green"><svg aria-hidden="true" class="icon activity" viewBox="0 0 24 24"><path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2" /></svg></span><h3>Roch Monitor</h3><svg aria-hidden="true" class="icon arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" />  <path d="M7 17 17 7" /></svg></div>
+    <p>Track live readings across your processor, graphics cards, drives and more.</p>
+    <div class="tool-meta"><span>Windows & Linux</span><span>v1.0.2</span></div>
+  </a>
+<a class="tool card" href="#roch-stresstest" data-category="Testing">
+    <div class="tool-head"><span class="tool-icon orange"><svg aria-hidden="true" class="icon flame" viewBox="0 0 24 24"><path d="M12 3q1 4 4 6.5t3 5.5a1 1 0 0 1-14 0 5 5 0 0 1 1-3 1 1 0 0 0 5 0c0-2-1.5-3-1.5-5q0-2 2.5-4" /></svg></span><h3>Roch StressTest</h3><svg aria-hidden="true" class="icon arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" />  <path d="M7 17 17 7" /></svg></div>
+    <p>Launch timed stability tests for CPU, memory and graphics hardware.</p>
+    <div class="tool-meta"><span>Windows & Linux</span><span>v1.1.0</span></div>
+  </a>
+<a class="tool card" href="#roch-nvram" data-category="Firmware">
+    <div class="tool-head"><span class="tool-icon red"><svg aria-hidden="true" class="icon circuit-board" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2" />  <path d="M11 9h4a2 2 0 0 0 2-2V3" />  <circle cx="9" cy="9" r="2" />  <path d="M7 21v-4a2 2 0 0 1 2-2h4" />  <circle cx="15" cy="15" r="2" /></svg></span><h3>Roch NVRAM</h3><svg aria-hidden="true" class="icon arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" />  <path d="M7 17 17 7" /></svg></div>
+    <p>Review, back up and edit AMI BIOS settings from your desktop.</p>
+    <div class="tool-meta"><span>Windows & Linux</span><span>v1.1.0</span></div>
+  </a>
+<a class="tool card" href="#roch-microcode" data-category="Firmware">
+    <div class="tool-head"><span class="tool-icon rose"><svg aria-hidden="true" class="icon microchip" viewBox="0 0 24 24"><path d="M10 12h4" />  <path d="M10 17h4" />  <path d="M10 7h4" />  <path d="M18 12h2" />  <path d="M18 18h2" />  <path d="M18 6h2" />  <path d="M4 12h2" />  <path d="M4 18h2" />  <path d="M4 6h2" />  <rect x="6" y="2" width="12" height="20" rx="2" /></svg></span><h3>Roch Microcode</h3><svg aria-hidden="true" class="icon arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" />  <path d="M7 17 17 7" /></svg></div>
+    <p>Transfer Intel CPU microcode between compatible BIOS images.</p>
+    <div class="tool-meta"><span>Windows x64</span><span>v1.0.1</span></div>
+  </a></div>
+</section>
+<section class="wrap block" id="youtube">
+  <div class="heading"><h2><svg aria-hidden="true" class="icon brand-youtube" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" fill="currentColor" stroke="none"/></svg>YouTube</h2><a class="link" href="youtube.html">Video library <svg aria-hidden="true" class="icon arrow-right" viewBox="0 0 24 24"><path d="M5 12h14" />  <path d="m12 5 7 7-7 7" /></svg></a></div>
+  <div class="channels"><article>
+    <a href="https://www.youtube.com/@RochDev" target="_blank" rel="noopener noreferrer" class="channel">
+      <img src="assets/dev.webp" width="54" height="54" loading="lazy" alt="">
+      <div><h3>Roch Dev <svg aria-hidden="true" class="icon arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" />  <path d="M7 17 17 7" /></svg></h3><p>Watch AI build Minecraft mods, then see how they hold up in game.</p></div>
+    </a>
+    <div class="video-row"><button type="button" class="video" data-video="xxoPuaREDf8" data-title="Opus 5.6 vs GPT-6.3 Astra Made a Natural Disaster Mod" data-channel="dev" data-views="3200">
+    <span class="thumbnail"><img src="assets/xxoPuaREDf8.webp" alt="" width="640" height="360" loading="lazy"><span class="duration">25:51</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>Opus 5.6 vs GPT-6.3 Astra Made a Natural Disaster Mod</strong>
+
+  </button>
+<button type="button" class="video" data-video="PuBQIRiTCvQ" data-title="Opus 5.6 Made a Nuke Mod in Minecraft" data-channel="dev" data-views="24000">
+    <span class="thumbnail"><img src="assets/PuBQIRiTCvQ.webp" alt="" width="640" height="360" loading="lazy"><span class="duration">15:42</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>Opus 5.6 Made a Nuke Mod in Minecraft</strong>
+
+  </button></div>
+  </article>
+<article>
+    <a href="https://www.youtube.com/@MateoPcTech" target="_blank" rel="noopener noreferrer" class="channel">
+      <img src="assets/tech.webp" width="54" height="54" loading="lazy" alt="">
+      <div><h3>Mateo PC Tech <svg aria-hidden="true" class="icon arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" />  <path d="M7 17 17 7" /></svg></h3><p>Follow along with BIOS walkthroughs, overclocking guides and benchmarks.</p></div>
+    </a>
+    <div class="video-row"><button type="button" class="video" data-video="iaJdap7-SzY" data-title="AMD PBO overclocking made easy" data-channel="tech" data-views="402">
+    <span class="thumbnail"><img src="assets/iaJdap7-SzY.webp" alt="" width="640" height="360" loading="lazy"><span class="duration">6:54</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>AMD PBO overclocking made easy</strong>
+
+  </button>
+<button type="button" class="video" data-video="SMO_uETkoMA" data-title="The Hidden Microcode Fix That Unlocks Free CPU Performance" data-channel="tech" data-views="2200">
+    <span class="thumbnail"><img src="assets/SMO_uETkoMA.webp" alt="" width="640" height="360" loading="lazy"><span class="duration">4:14</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>The Hidden Microcode Fix That Unlocks Free CPU Performance</strong>
+
+  </button></div>
+  </article></div>
+</section>
+<section class="wrap block" id="community">
+  <div class="heading"><h2><svg aria-hidden="true" class="icon users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />  <path d="M16 3.128a4 4 0 0 1 0 7.744" />  <path d="M22 21v-2a4 4 0 0 0-3-3.87" />  <circle cx="9" cy="7" r="4" /></svg>Community</h2></div>
+  <div class="community-grid">
+    <a href="https://www.skool.com/prompt-to-mod-2085/about" target="_blank" rel="noopener noreferrer" class="card school">
+      <div class="network"><svg aria-hidden="true" class="icon graduation-cap" viewBox="0 0 24 24"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" />  <path d="M22 10v6" />  <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" /></svg> Skool</div>
+      <h3>Prompt to Mod <svg aria-hidden="true" class="icon arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" />  <path d="M7 17 17 7" /></svg></h3>
+      <p>Build Minecraft mods with AI using the lessons, source code and assets from my videos.</p>
+    </a>
+    <a href="https://discord.com/invite/SbnpTT9veg" target="_blank" rel="noopener noreferrer" class="card">
+      <div class="network"><svg aria-hidden="true" class="icon brand-discord" viewBox="0 0 24 24"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z" fill="currentColor" stroke="none"/></svg> Discord</div>
+      <h3>Roch Dev <svg aria-hidden="true" class="icon arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" />  <path d="M7 17 17 7" /></svg></h3><p>Share builds, report bugs and help decide what comes to Minecraft next.</p>
+    </a>
+<a href="https://discord.gg/hPze8rTxqJ" target="_blank" rel="noopener noreferrer" class="card">
+      <div class="network"><svg aria-hidden="true" class="icon brand-discord" viewBox="0 0 24 24"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z" fill="currentColor" stroke="none"/></svg> Discord</div>
+      <h3>Mateo PC Tech <svg aria-hidden="true" class="icon arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" />  <path d="M7 17 17 7" /></svg></h3><p>Compare PC builds, troubleshoot unstable settings and swap benchmark results.</p>
+    </a>
+  </div>
+</section>
+<dialog class="details" data-id="roch-kaiju" aria-labelledby="name-roch-kaiju">
+    <div class="dialog-bar">
+      <div class="detail-label">Minecraft mod · Java & Bedrock</div><button type="button" data-close class="circle" aria-label="Close"><svg aria-hidden="true" class="icon x" viewBox="0 0 24 24"><path d="M18 6 6 18" />  <path d="m6 6 12 12" /></svg></button>
+    </div>
+    <div class="detail-body">
+      <h2 id="name-roch-kaiju">Roch Kaiju</h2>
+
+        <div class="filters" aria-label="Minecraft edition" role="group"><button data-edition="0" aria-pressed="true">Java Edition</button>
+<button data-edition="1" aria-pressed="false">Bedrock Edition</button></div>
+        <div class="edition" >
+    <p>Set up a duel between Godzilla Earth and Void Ghidorah, take control of a flying Servum, or follow Godzillasaurus through two mutations. Each kaiju has its own attacks, defenses and movement.</p>
+    <h3>Install on Java Edition</h3>
+    <p>Choose a file for your Minecraft version and loader on CurseForge. Put the JAR in your profile’s mods folder. On Fabric, install the matching Fabric API too.</p>
+    <p>With commands enabled, start a battle with <code>/kaiju battle burning destoroyah</code>.</p>
+    <div class="actions">
+      <a class="btn primary" href="https://www.curseforge.com/minecraft/mc-mods/roch-kaiju" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="icon brand-curseforge" viewBox="0 0 24 24"><path d="M18.326 9.2145S23.2261 8.4418 24 6.1882h-7.5066V4.4H0l2.0318 2.3576V9.173s5.1267-.2665 7.1098 1.2372c2.7146 2.516-3.053 5.917-3.053 5.917L5.0995 19.6c1.5465-1.4726 4.494-3.3775 9.8983-3.2857-2.0565.65-4.1245 1.6651-5.7344 3.2857h10.9248l-1.0288-3.2726s-7.918-4.6688-.8336-7.1127z" fill="currentColor" stroke="none"/></svg> Get on CurseForge <svg aria-hidden="true" class="icon arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" />  <path d="M7 17 17 7" /></svg></a>
+      <button class="btn ghost" type="button" data-video="rJRwQhiBSnM" data-title="Fable 5.2 Made a Godzilla Earth Mod in Minecraft"><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg> Watch Video</button>
+    </div>
+  </div>
+<div class="edition" hidden>
+    <p>Watch Minus Godzilla rise out of the ocean or call down King Ghidorah in a meteor. Use the Kaiju Link to ride a monster and take control of its attacks.</p>
+    <h3>Install on Bedrock Edition</h3>
+    <p>Open the downloaded .mcaddon in Minecraft. Create or edit a world and activate the Roch Kaiju behavior pack. The resource pack comes with it.</p>
+    <p>Use a spawn egg in Creative or craft a Kaiju Link in Survival. Enable cheats if you want to use commands.</p>
+    <div class="actions">
+      <a class="btn primary" href="https://www.curseforge.com/minecraft-bedrock/addons/roch-kaiju" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="icon brand-curseforge" viewBox="0 0 24 24"><path d="M18.326 9.2145S23.2261 8.4418 24 6.1882h-7.5066V4.4H0l2.0318 2.3576V9.173s5.1267-.2665 7.1098 1.2372c2.7146 2.516-3.053 5.917-3.053 5.917L5.0995 19.6c1.5465-1.4726 4.494-3.3775 9.8983-3.2857-2.0565.65-4.1245 1.6651-5.7344 3.2857h10.9248l-1.0288-3.2726s-7.918-4.6688-.8336-7.1127z" fill="currentColor" stroke="none"/></svg> Get on CurseForge <svg aria-hidden="true" class="icon arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" />  <path d="M7 17 17 7" /></svg></a>
+      <button class="btn ghost" type="button" data-video="rJRwQhiBSnM" data-title="Fable 5.2 Made a Godzilla Earth Mod in Minecraft"><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg> Watch Video</button>
+    </div>
+  </div>
+    </div>
+  </dialog>
+<dialog class="details" data-id="roch-titans" aria-labelledby="name-roch-titans">
+    <div class="dialog-bar">
+      <div class="detail-label">Minecraft mod · Java Edition</div><button type="button" data-close class="circle" aria-label="Close"><svg aria-hidden="true" class="icon x" viewBox="0 0 24 24"><path d="M18 6 6 18" />  <path d="m6 6 12 12" /></svg></button>
+    </div>
+    <div class="detail-body">
+      <h2 id="name-roch-titans">Roch Titans</h2>
+
+        <div class="edition" >
+    <p>Grab and throw mobs as Kong, fire a tail ray as Rochzilla or heal allies with Kittzilla’s shockwave. Hand control to the AI to watch two titans fight on their own.</p>
+    <h3>Install on Java Edition</h3>
+    <p>Choose your Java Edition version and loader on CurseForge. Place the JAR in your profile’s mods folder. Install the matching Fabric API if you use Fabric.</p>
+    <p>In Creative, summon Kong with <code>/summon rochtitans:kong</code> and right-click with an empty hand to ride him.</p>
+    <div class="actions">
+      <a class="btn primary" href="https://www.curseforge.com/minecraft/mc-mods/roch-titans" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="icon brand-curseforge" viewBox="0 0 24 24"><path d="M18.326 9.2145S23.2261 8.4418 24 6.1882h-7.5066V4.4H0l2.0318 2.3576V9.173s5.1267-.2665 7.1098 1.2372c2.7146 2.516-3.053 5.917-3.053 5.917L5.0995 19.6c1.5465-1.4726 4.494-3.3775 9.8983-3.2857-2.0565.65-4.1245 1.6651-5.7344 3.2857h10.9248l-1.0288-3.2726s-7.918-4.6688-.8336-7.1127z" fill="currentColor" stroke="none"/></svg> Get on CurseForge <svg aria-hidden="true" class="icon arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" />  <path d="M7 17 17 7" /></svg></a>
+      <button class="btn ghost" type="button" data-video="uk_mqoGHSc8" data-title="Gemini 4 NEON Made a Titans Mod in Minecraft"><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg> Watch Video</button>
+    </div>
+  </div>
+    </div>
+  </dialog>
+<dialog class="details" data-id="roch-loader" aria-labelledby="name-roch-loader">
+    <div class="dialog-bar">
+      <div class="detail-label">Mod loader · In development</div><button type="button" data-close class="circle" aria-label="Close"><svg aria-hidden="true" class="icon x" viewBox="0 0 24 24"><path d="M18 6 6 18" />  <path d="m6 6 12 12" /></svg></button>
+    </div>
+    <div class="detail-body">
+      <h2 id="name-roch-loader">Roch Mod Loader</h2>
+
+        <p>Roch checks dependencies and remaps classes before the game starts. Its Java compatibility layers let selected Fabric, Quilt, Forge and NeoForge mods share a Minecraft Java profile.</p>
+        <ul><li>Launch through the official Minecraft Launcher, Roch Client or the command line.</li>
+<li>Check a mod folder for missing dependencies before starting the game.</li>
+<li>Try the optional Rochium terrain renderer on compatible systems.</li></ul>
+
+        <aside><svg aria-hidden="true" class="icon circle-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" />  <line x1="12" x2="12" y1="8" y2="12" />  <line x1="12" x2="12.01" y1="16" y2="16" /></svg><span>The Windows alpha is still in testing. Compatibility depends on the exact Minecraft version, mods and dependencies. There’s no public download yet.</span></aside>
+        <div class="actions">
+          <a href="https://discord.com/invite/SbnpTT9veg" target="_blank" rel="noopener noreferrer" class="btn primary"><svg aria-hidden="true" class="icon brand-discord" viewBox="0 0 24 24"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z" fill="currentColor" stroke="none"/></svg> Join Roch Dev</a>
+        </div>
+    </div>
+  </dialog>
+<dialog class="details" data-id="roch-client" aria-labelledby="name-roch-client">
+    <div class="dialog-bar">
+      <div class="detail-label">Desktop client · In development</div><button type="button" data-close class="circle" aria-label="Close"><svg aria-hidden="true" class="icon x" viewBox="0 0 24 24"><path d="M18 6 6 18" />  <path d="m6 6 12 12" /></svg></button>
+    </div>
+    <div class="detail-body">
+      <h2 id="name-roch-client">Roch Client</h2>
+      <img class="preview" loading="lazy" src="assets/gallery.webp" width="1180" height="760" alt="Roch Client Gallery showing six Minecraft profiles with their versions and mod counts">
+
+        <p>Roch Client is a desktop launcher for Minecraft Java. Each profile has its own worlds, mods and settings, so a test build can stay separate from your main game.</p>
+        <ul><li>Choose a profile in Gallery, Vista, Workbench or Classic view.</li>
+<li>Browse Modrinth, manage installed mods and check for conflicts.</li>
+<li>Inspect launch logs and manage the optional Rochium renderer per profile.</li></ul>
+
+        <aside><svg aria-hidden="true" class="icon circle-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" />  <line x1="12" x2="12" y1="8" y2="12" />  <line x1="12" x2="12.01" y1="16" y2="16" /></svg><span>The Windows client is in development. The screenshot shows an alpha build. There’s no public download yet.</span></aside>
+        <div class="actions">
+          <a href="https://discord.com/invite/SbnpTT9veg" target="_blank" rel="noopener noreferrer" class="btn primary"><svg aria-hidden="true" class="icon brand-discord" viewBox="0 0 24 24"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z" fill="currentColor" stroke="none"/></svg> Join Roch Dev</a>
+        </div>
+    </div>
+  </dialog>
+<dialog class="details" data-id="roch-cpu" aria-labelledby="name-roch-cpu">
+    <div class="dialog-bar">
+      <div class="detail-label">Tuning · Windows & Linux</div><button type="button" data-close class="circle" aria-label="Close"><svg aria-hidden="true" class="icon x" viewBox="0 0 24 24"><path d="M18 6 6 18" />  <path d="m6 6 12 12" /></svg></button>
+    </div>
+    <div class="detail-body">
+      <h2 id="name-roch-cpu"><span class="tool-icon red"><svg aria-hidden="true" class="icon cpu" viewBox="0 0 24 24"><path d="M12 20v2" />  <path d="M12 2v2" />  <path d="M17 20v2" />  <path d="M17 2v2" />  <path d="M2 12h2" />  <path d="M2 17h2" />  <path d="M2 7h2" />  <path d="M20 12h2" />  <path d="M20 17h2" />  <path d="M20 7h2" />  <path d="M7 20v2" />  <path d="M7 2v2" />  <rect x="4" y="4" width="16" height="16" rx="2" />  <rect x="8" y="8" width="8" height="8" rx="1" /></svg></span>Roch CPU</h2>
+
+        <p>Adjust the settings your CPU and BIOS expose in one window. Compare power limits and ratios on Intel, use Curve Optimizer on supported Ryzen systems, and tune DDR5 memory.</p>
+        <ul><li>Supports Intel LGA1700, LGA1851 and compatible AMD Ryzen systems.</li>
+<li>The available controls depend on the processor, motherboard and BIOS.</li></ul>
+
+        <aside><svg aria-hidden="true" class="icon circle-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" />  <line x1="12" x2="12" y1="8" y2="12" />  <line x1="12" x2="12.01" y1="16" y2="16" /></svg><span>Tuning can cause instability. Record your original settings and test each change.</span></aside>
+        <div class="actions">
+          <a href="https://github.com/1xroch/Roch-CPU/releases/latest" target="_blank" rel="noopener noreferrer" class="btn primary"><svg aria-hidden="true" class="icon download" viewBox="0 0 24 24"><path d="M12 15V3" />  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />  <path d="m7 10 5 5 5-5" /></svg> Latest release</a>
+            <a class="btn ghost" href="https://github.com/1xroch/Roch-CPU" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="icon brand-github" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" fill="currentColor" stroke="none"/></svg> View source</a>
+        </div>
+    </div>
+  </dialog>
+<dialog class="details" data-id="roch-gpu" aria-labelledby="name-roch-gpu">
+    <div class="dialog-bar">
+      <div class="detail-label">Tuning · Windows & Linux</div><button type="button" data-close class="circle" aria-label="Close"><svg aria-hidden="true" class="icon x" viewBox="0 0 24 24"><path d="M18 6 6 18" />  <path d="m6 6 12 12" /></svg></button>
+    </div>
+    <div class="detail-body">
+      <h2 id="name-roch-gpu"><span class="tool-icon teal"><svg aria-hidden="true" class="icon gpu" viewBox="0 0 24 24"><path d="M2 17h18a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H2" />  <path d="M2 21V3" />  <path d="M7 17v3a1 1 0 0 0 1 1h5a1 1 0 0 0 1-1v-3" />  <circle cx="16" cy="11" r="2" />  <circle cx="8" cy="11" r="2" /></svg></span>Roch GPU</h2>
+
+        <p>Watch temperature, board power and core voltage as you adjust supported graphics cards. Save profiles for different workloads and switch between cards in a multi-GPU PC.</p>
+        <ul><li>Supports NVIDIA, AMD and Intel Arc on Windows, and AMD on Linux.</li>
+<li>Read hot spot and individual memory chip temperatures on supported RTX 50 cards.</li></ul>
+
+        <aside><svg aria-hidden="true" class="icon circle-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" />  <line x1="12" x2="12" y1="8" y2="12" />  <line x1="12" x2="12.01" y1="16" y2="16" /></svg><span>Clock, voltage and fan changes can affect stability and cooling. Keep track of your original settings.</span></aside>
+        <div class="actions">
+          <a href="https://github.com/1xroch/Roch-GPU/releases/latest" target="_blank" rel="noopener noreferrer" class="btn primary"><svg aria-hidden="true" class="icon download" viewBox="0 0 24 24"><path d="M12 15V3" />  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />  <path d="m7 10 5 5 5-5" /></svg> Latest release</a>
+            <a class="btn ghost" href="https://github.com/1xroch/Roch-GPU" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="icon brand-github" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" fill="currentColor" stroke="none"/></svg> View source</a>
+        </div>
+    </div>
+  </dialog>
+<dialog class="details" data-id="roch-viewer" aria-labelledby="name-roch-viewer">
+    <div class="dialog-bar">
+      <div class="detail-label">Monitoring · Windows & Linux</div><button type="button" data-close class="circle" aria-label="Close"><svg aria-hidden="true" class="icon x" viewBox="0 0 24 24"><path d="M18 6 6 18" />  <path d="m6 6 12 12" /></svg></button>
+    </div>
+    <div class="detail-body">
+      <h2 id="name-roch-viewer"><span class="tool-icon violet"><svg aria-hidden="true" class="icon memory-stick" viewBox="0 0 24 24"><path d="M12 12v-2" />  <path d="M12 18v-2" />  <path d="M16 12v-2" />  <path d="M16 18v-2" />  <path d="M2 11h1.5" />  <path d="M20 18v-2" />  <path d="M20.5 11H22" />  <path d="M4 18v-2" />  <path d="M8 12v-2" />  <path d="M8 18v-2" />  <rect x="2" y="6" width="20" height="10" rx="2" /></svg></span>Roch Viewer</h2>
+
+        <p>Check the timings your board actually trained after a BIOS change. Compare live readings with the memory module’s SPD data, review hardware details and capture a summary to share.</p>
+        <ul><li>Read-only access on supported Intel and AMD systems.</li>
+<li>Customize the summary layout and save screenshots of your configuration.</li></ul>
+        <a class="link" href="assets/viewer-summary.webp" target="_blank" rel="noopener noreferrer">Open full-size Summary screenshot <svg aria-hidden="true" class="icon arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" />  <path d="M7 17 17 7" /></svg></a>
+
+        <div class="actions">
+          <a href="https://github.com/1xroch/Roch-Viewer/releases/latest" target="_blank" rel="noopener noreferrer" class="btn primary"><svg aria-hidden="true" class="icon download" viewBox="0 0 24 24"><path d="M12 15V3" />  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />  <path d="m7 10 5 5 5-5" /></svg> Latest release</a>
+            <a class="btn ghost" href="https://github.com/1xroch/Roch-Viewer" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="icon brand-github" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" fill="currentColor" stroke="none"/></svg> View source</a>
+        </div>
+    </div>
+  </dialog>
+<dialog class="details" data-id="roch-monitor" aria-labelledby="name-roch-monitor">
+    <div class="dialog-bar">
+      <div class="detail-label">Monitoring · Windows & Linux</div><button type="button" data-close class="circle" aria-label="Close"><svg aria-hidden="true" class="icon x" viewBox="0 0 24 24"><path d="M18 6 6 18" />  <path d="m6 6 12 12" /></svg></button>
+    </div>
+    <div class="detail-body">
+      <h2 id="name-roch-monitor"><span class="tool-icon green"><svg aria-hidden="true" class="icon activity" viewBox="0 0 24 24"><path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2" /></svg></span>Roch Monitor</h2>
+
+        <p>Find the hottest core or a sudden power spike without watching the sensors every second. Roch Monitor records current, minimum, maximum and average values in a single read-only window.</p>
+        <ul><li>Check per-core temperatures, clocks and effective clock speeds.</li>
+<li>Monitor memory, motherboard sensors, storage, network traffic and hardware errors.</li></ul>
+
+        <div class="actions">
+          <a href="https://github.com/1xroch/Roch-Monitor/releases/latest" target="_blank" rel="noopener noreferrer" class="btn primary"><svg aria-hidden="true" class="icon download" viewBox="0 0 24 24"><path d="M12 15V3" />  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />  <path d="m7 10 5 5 5-5" /></svg> Latest release</a>
+            <a class="btn ghost" href="https://github.com/1xroch/Roch-Monitor" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="icon brand-github" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" fill="currentColor" stroke="none"/></svg> View source</a>
+        </div>
+    </div>
+  </dialog>
+<dialog class="details" data-id="roch-stresstest" aria-labelledby="name-roch-stresstest">
+    <div class="dialog-bar">
+      <div class="detail-label">Testing · Windows & Linux</div><button type="button" data-close class="circle" aria-label="Close"><svg aria-hidden="true" class="icon x" viewBox="0 0 24 24"><path d="M18 6 6 18" />  <path d="m6 6 12 12" /></svg></button>
+    </div>
+    <div class="detail-body">
+      <h2 id="name-roch-stresstest"><span class="tool-icon orange"><svg aria-hidden="true" class="icon flame" viewBox="0 0 24 24"><path d="M12 3q1 4 4 6.5t3 5.5a1 1 0 0 1-14 0 5 5 0 0 1 1-3 1 1 0 0 0 5 0c0-2-1.5-3-1.5-5q0-2 2.5-4" /></svg></span>Roch StressTest</h2>
+
+        <p>Run a stability check after a hardware change. Pick a supported test, set a time limit and stop at the first detected error.</p>
+        <ul><li>Launch tools such as Prime95, y-cruncher and memtest_vulkan.</li>
+<li>Available tests vary by platform. Some tools, including OCCT, require a separate download.</li></ul>
+
+        <aside><svg aria-hidden="true" class="icon circle-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" />  <line x1="12" x2="12" y1="8" y2="12" />  <line x1="12" x2="12.01" y1="16" y2="16" /></svg><span>Stress tests place a sustained load on your PC. Monitor temperatures while testing.</span></aside>
+        <div class="actions">
+          <a href="https://github.com/1xroch/Roch-StressTest/releases/latest" target="_blank" rel="noopener noreferrer" class="btn primary"><svg aria-hidden="true" class="icon download" viewBox="0 0 24 24"><path d="M12 15V3" />  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />  <path d="m7 10 5 5 5-5" /></svg> Latest release</a>
+            <a class="btn ghost" href="https://github.com/1xroch/Roch-StressTest" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="icon brand-github" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" fill="currentColor" stroke="none"/></svg> View source</a>
+        </div>
+    </div>
+  </dialog>
+<dialog class="details" data-id="roch-nvram" aria-labelledby="name-roch-nvram">
+    <div class="dialog-bar">
+      <div class="detail-label">Firmware · Windows & Linux</div><button type="button" data-close class="circle" aria-label="Close"><svg aria-hidden="true" class="icon x" viewBox="0 0 24 24"><path d="M18 6 6 18" />  <path d="m6 6 12 12" /></svg></button>
+    </div>
+    <div class="detail-body">
+      <h2 id="name-roch-nvram"><span class="tool-icon red"><svg aria-hidden="true" class="icon circuit-board" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2" />  <path d="M11 9h4a2 2 0 0 0 2-2V3" />  <circle cx="9" cy="9" r="2" />  <path d="M7 21v-4a2 2 0 0 1 2-2h4" />  <circle cx="15" cy="15" r="2" /></svg></span>Roch NVRAM</h2>
+
+        <p>Read the current AMI firmware configuration, queue individual changes and review the values before writing. The editor backs up the settings, rechecks them and verifies each write.</p>
+        <ul><li>Read settings with AMI SCEWIN on Windows or natively on Linux.</li>
+<li>Inspect saved settings offline before making changes on a live system.</li></ul>
+
+        <aside><svg aria-hidden="true" class="icon circle-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" />  <line x1="12" x2="12" y1="8" y2="12" />  <line x1="12" x2="12.01" y1="16" y2="16" /></svg><span>Incorrect firmware settings can keep a PC from starting. Know how to reset the CMOS or recover the BIOS first.</span></aside>
+        <div class="actions">
+          <a href="https://github.com/1xroch/Roch-NVRAM/releases/latest" target="_blank" rel="noopener noreferrer" class="btn primary"><svg aria-hidden="true" class="icon download" viewBox="0 0 24 24"><path d="M12 15V3" />  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />  <path d="m7 10 5 5 5-5" /></svg> Latest release</a>
+            <a class="btn ghost" href="https://github.com/1xroch/Roch-NVRAM" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="icon brand-github" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" fill="currentColor" stroke="none"/></svg> View source</a>
+        </div>
+    </div>
+  </dialog>
+<dialog class="details" data-id="roch-microcode" aria-labelledby="name-roch-microcode">
+    <div class="dialog-bar">
+      <div class="detail-label">Firmware · Windows x64</div><button type="button" data-close class="circle" aria-label="Close"><svg aria-hidden="true" class="icon x" viewBox="0 0 24 24"><path d="M18 6 6 18" />  <path d="m6 6 12 12" /></svg></button>
+    </div>
+    <div class="detail-body">
+      <h2 id="name-roch-microcode"><span class="tool-icon rose"><svg aria-hidden="true" class="icon microchip" viewBox="0 0 24 24"><path d="M10 12h4" />  <path d="M10 17h4" />  <path d="M10 7h4" />  <path d="M18 12h2" />  <path d="M18 18h2" />  <path d="M18 6h2" />  <path d="M4 12h2" />  <path d="M4 18h2" />  <path d="M4 6h2" />  <rect x="6" y="2" width="12" height="20" rx="2" /></svg></span>Roch Microcode</h2>
+
+        <p>Open an older donor BIOS and a newer image, compare the available Intel microcodes and select a revision to transfer. Roch Microcode builds and verifies the output before USB preparation.</p>
+        <ul><li>Checks supported ASUS, MSI, ASRock and Gigabyte firmware layouts.</li>
+<li>Choose a self-contained build or install the .NET 10 Desktop Runtime for the smaller package.</li></ul>
+
+        <aside><svg aria-hidden="true" class="icon circle-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" />  <line x1="12" x2="12" y1="8" y2="12" />  <line x1="12" x2="12.01" y1="16" y2="16" /></svg><span>Firmware modification can leave a board unbootable. Read the verification limits and recovery instructions before use.</span></aside>
+        <div class="actions">
+          <a href="https://github.com/1xroch/Roch-Microcode/releases/latest" target="_blank" rel="noopener noreferrer" class="btn primary"><svg aria-hidden="true" class="icon download" viewBox="0 0 24 24"><path d="M12 15V3" />  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />  <path d="m7 10 5 5 5-5" /></svg> Latest release</a>
+            <a class="btn ghost" href="https://github.com/1xroch/Roch-Microcode" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="icon brand-github" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" fill="currentColor" stroke="none"/></svg> View source</a>
+        </div>
+    </div>
+  </dialog></main>
+  <footer><div class="wrap">
+  <div class="footer-links">
+    <a class="brand" href="index.html" aria-label="Roch home"><img src="assets/roch.svg" width="42" height="35" alt="">ROCH</a>
+    <div class="socials"><a class="social" href="https://x.com/1xroch" target="_blank" rel="noopener noreferrer" aria-label="X" title="X"><svg aria-hidden="true" class="icon brand-x" viewBox="0 0 24 24"><path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z" fill="currentColor" stroke="none"/></svg></a><a class="social" href="https://github.com/1xroch" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><svg aria-hidden="true" class="icon brand-github" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" fill="currentColor" stroke="none"/></svg></a><a class="social" href="https://www.curseforge.com/members/1xroch/projects" target="_blank" rel="noopener noreferrer" aria-label="CurseForge" title="CurseForge"><svg aria-hidden="true" class="icon brand-curseforge" viewBox="0 0 24 24"><path d="M18.326 9.2145S23.2261 8.4418 24 6.1882h-7.5066V4.4H0l2.0318 2.3576V9.173s5.1267-.2665 7.1098 1.2372c2.7146 2.516-3.053 5.917-3.053 5.917L5.0995 19.6c1.5465-1.4726 4.494-3.3775 9.8983-3.2857-2.0565.65-4.1245 1.6651-5.7344 3.2857h10.9248l-1.0288-3.2726s-7.918-4.6688-.8336-7.1127z" fill="currentColor" stroke="none"/></svg></a></div>
+    <a href="https://mateopctech.com/" target="_blank" rel="noopener noreferrer">MateoPCTech.com <svg aria-hidden="true" class="icon arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" />  <path d="M7 17 17 7" /></svg></a>
+    <a href="https://www.skool.com/prompt-to-mod-2085/about" target="_blank" rel="noopener noreferrer">Skool <svg aria-hidden="true" class="icon arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" />  <path d="M7 17 17 7" /></svg></a>
+    <a href="#home">Back to top <svg aria-hidden="true" class="icon arrow-up" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7" />  <path d="M12 19V5" /></svg></a>
+  </div>
+  <div class="fineprint"><span>© 2026 Roch</span><span>Unofficial Minecraft projects. Not affiliated with Mojang or Microsoft.</span></div>
+</div></footer>
+  <dialog id="player" aria-labelledby="video-name">
+    <div class="dialog-bar"><h2 id="video-name">Watch video</h2><button type="button" data-close class="circle" aria-label="Close"><svg aria-hidden="true" class="icon x" viewBox="0 0 24 24"><path d="M18 6 6 18" />  <path d="m6 6 12 12" /></svg></button></div>
+    <div id="frame"></div>
+    <a class="link" id="watch-on-youtube" target="_blank" rel="noopener noreferrer">Watch on YouTube <svg aria-hidden="true" class="icon arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" />  <path d="M7 17 17 7" /></svg></a>
+  </dialog>
+</body>
+</html>

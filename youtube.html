@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Video Library | Roch</title>
+  <meta name="description" content="Watch Minecraft builds from Roch Dev and hardware guides from Mateo PC Tech.">
+  <meta name="theme-color" content="#f8f8f9">
+  <meta property="og:title" content="Video Library | Roch">
+  <meta property="og:description" content="Watch Minecraft builds from Roch Dev and hardware guides from Mateo PC Tech.">
+  <link rel="icon" href="assets/roch.svg" type="image/svg+xml">
+
+  <link rel="stylesheet" href="styles.css">
+  <script src="theme.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body id="home">
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="topbar">
+  <div class="wrap bar">
+    <a class="brand" href="index.html" aria-label="Roch home"><img src="assets/roch.svg" width="42" height="35" alt="">ROCH</a>
+    <nav id="navigation" aria-label="Main">
+      <a href="index.html#home" >Home</a>
+<a href="index.html#minecraft" >Minecraft</a>
+<a href="index.html#tools" >PC Tools</a>
+<a href="youtube.html" aria-current="page">YouTube</a>
+<a href="index.html#community" >Community</a>
+    </nav>
+    <div class="bar-actions">
+      <div class="socials"><a class="social" href="https://x.com/1xroch" target="_blank" rel="noopener noreferrer" aria-label="X" title="X"><svg aria-hidden="true" class="icon brand-x" viewBox="0 0 24 24"><path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z" fill="currentColor" stroke="none"/></svg></a><a class="social" href="https://github.com/1xroch" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><svg aria-hidden="true" class="icon brand-github" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" fill="currentColor" stroke="none"/></svg></a><a class="social" href="https://www.curseforge.com/members/1xroch/projects" target="_blank" rel="noopener noreferrer" aria-label="CurseForge" title="CurseForge"><svg aria-hidden="true" class="icon brand-curseforge" viewBox="0 0 24 24"><path d="M18.326 9.2145S23.2261 8.4418 24 6.1882h-7.5066V4.4H0l2.0318 2.3576V9.173s5.1267-.2665 7.1098 1.2372c2.7146 2.516-3.053 5.917-3.053 5.917L5.0995 19.6c1.5465-1.4726 4.494-3.3775 9.8983-3.2857-2.0565.65-4.1245 1.6651-5.7344 3.2857h10.9248l-1.0288-3.2726s-7.918-4.6688-.8336-7.1127z" fill="currentColor" stroke="none"/></svg></a></div>
+      <button type="button" class="plain" id="theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode"><svg aria-hidden="true" class="icon sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" />  <path d="M12 2v2" />  <path d="M12 20v2" />  <path d="m4.93 4.93 1.41 1.41" />  <path d="m17.66 17.66 1.41 1.41" />  <path d="M2 12h2" />  <path d="M20 12h2" />  <path d="m6.34 17.66-1.41 1.41" />  <path d="m19.07 4.93-1.41 1.41" /></svg><svg aria-hidden="true" class="icon moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" /></svg></button>
+      <div class="dropdown">
+        <button type="button" class="discord-button" aria-expanded="false" aria-controls="servers" aria-label="Join Discord">
+          <svg aria-hidden="true" class="icon brand-discord" viewBox="0 0 24 24"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z" fill="currentColor" stroke="none"/></svg> <span><span>Join </span>Discord</span> <svg aria-hidden="true" class="icon chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" /></svg>
+        </button>
+        <div id="servers" hidden>
+          <a href="https://discord.com/invite/SbnpTT9veg" target="_blank" rel="noopener noreferrer"><img src="assets/dev.webp" alt="" width="34" height="34"><span>Roch Dev<small>Minecraft mods</small></span><svg aria-hidden="true" class="icon arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" />  <path d="M7 17 17 7" /></svg></a>
+<a href="https://discord.gg/hPze8rTxqJ" target="_blank" rel="noopener noreferrer"><img src="assets/tech.webp" alt="" width="34" height="34"><span>Mateo PC Tech<small>PC hardware</small></span><svg aria-hidden="true" class="icon arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" />  <path d="M7 17 17 7" /></svg></a>
+        </div>
+      </div>
+      <button class="plain hamburger" type="button" aria-controls="navigation" aria-label="Toggle navigation" aria-expanded="false"><svg aria-hidden="true" class="icon menu" viewBox="0 0 24 24"><path d="M4 5h16" />  <path d="M4 12h16" />  <path d="M4 19h16" /></svg><svg aria-hidden="true" class="icon x" viewBox="0 0 24 24"><path d="M18 6 6 18" />  <path d="m6 6 12 12" /></svg></button>
+    </div>
+  </div>
+</header>
+  <main id="main"><section class="wrap library">
+  <a class="link" href="index.html#youtube"><svg aria-hidden="true" class="icon arrow-left" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7" />  <path d="M19 12H5" /></svg> Back to channels</a>
+  <h1>Video Library</h1>
+  <div class="library-filters">
+    <div class="filters" role="group" aria-label="Filter by channel">
+      <button data-channel-filter="" aria-pressed="true">All</button>
+      <button data-channel-filter="dev" aria-pressed="false">Roch Dev</button>
+<button data-channel-filter="tech" aria-pressed="false">Mateo PC Tech</button>
+    </div>
+    <label><svg aria-hidden="true" class="icon search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34" />  <circle cx="11" cy="11" r="8" /></svg><input type="search" id="search" aria-label="Search videos" placeholder="Search videos"></label>
+    <select aria-label="Sort videos" id="order"><option value="channel">By channel</option><option value="popular">Most viewed</option><option value="title">Title A–Z</option></select>
+  </div>
+  <p id="results" role="status"></p>
+  <div class="video-grid"><button type="button" class="video" data-video="xxoPuaREDf8" data-title="Opus 5.6 vs GPT-6.3 Astra Made a Natural Disaster Mod" data-channel="dev" data-views="3200">
+    <span class="thumbnail"><img src="assets/xxoPuaREDf8.webp" alt="" width="640" height="360" loading="lazy"><span class="duration">25:51</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>Opus 5.6 vs GPT-6.3 Astra Made a Natural Disaster Mod</strong>
+    <small>Roch Dev · 3.2K views</small>
+  </button>
+<button type="button" class="video" data-video="PuBQIRiTCvQ" data-title="Opus 5.6 Made a Nuke Mod in Minecraft" data-channel="dev" data-views="24000">
+    <span class="thumbnail"><img src="assets/PuBQIRiTCvQ.webp" alt="" width="640" height="360" loading="lazy"><span class="duration">15:42</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>Opus 5.6 Made a Nuke Mod in Minecraft</strong>
+    <small>Roch Dev · 24K views</small>
+  </button>
+<button type="button" class="video" data-video="wNnmMbvdoKY" data-title="GPT-6.3 Astra Made an Ultra Realistic Animal Mod in Minecraft" data-channel="dev" data-views="7200">
+    <span class="thumbnail"><img src="assets/wNnmMbvdoKY.webp" alt="" width="640" height="360" loading="lazy"><span class="duration">15:12</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>GPT-6.3 Astra Made an Ultra Realistic Animal Mod in Minecraft</strong>
+    <small>Roch Dev · 7.2K views</small>
+  </button>
+<button type="button" class="video" data-video="ypX9HrCLO1U" data-title="Gemini 4 Helium Made a Dragon Ball Z Mod in Minecraft" data-channel="dev" data-views="4600">
+    <span class="thumbnail"><img src="assets/ypX9HrCLO1U.webp" alt="" width="640" height="360" loading="lazy"><span class="duration">21:35</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>Gemini 4 Helium Made a Dragon Ball Z Mod in Minecraft</strong>
+    <small>Roch Dev · 4.6K views</small>
+  </button>
+<button type="button" class="video" data-video="HYCussbEefE" data-title="GPT-6.3 Astra Added SpaceGodzilla to Minecraft" data-channel="dev" data-views="10000">
+    <span class="thumbnail"><img src="assets/HYCussbEefE.webp" alt="" width="640" height="360" loading="lazy"><span class="duration">13:17</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>GPT-6.3 Astra Added SpaceGodzilla to Minecraft</strong>
+    <small>Roch Dev · 10K views</small>
+  </button>
+<button type="button" class="video" data-video="9i1JKBqN1tk" data-title="GPT-6.3 Astra Made an Avengers Doomsday Mod in Minecraft" data-channel="dev" data-views="22000">
+    <span class="thumbnail"><img src="assets/9i1JKBqN1tk.webp" alt="" width="640" height="360" loading="lazy"><span class="duration">23:25</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>GPT-6.3 Astra Made an Avengers Doomsday Mod in Minecraft</strong>
+    <small>Roch Dev · 22K views</small>
+  </button>
+<button type="button" class="video" data-video="JKXbup7E2Ec" data-title="Gemini 4 Neon Added Alien X to Minecraft" data-channel="dev" data-views="8400">
+    <span class="thumbnail"><img src="assets/JKXbup7E2Ec.webp" alt="" width="640" height="360" loading="lazy"><span class="duration">9:37</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>Gemini 4 Neon Added Alien X to Minecraft</strong>
+    <small>Roch Dev · 8.4K views</small>
+  </button>
+<button type="button" class="video" data-video="ytX-Kc2-K4s" data-title="GPT-6.3 Astra vs Fable 5.2 Made a Nuke Mod in Minecraft" data-channel="dev" data-views="72000">
+    <span class="thumbnail"><img src="assets/ytX-Kc2-K4s.webp" alt="" width="640" height="360" loading="lazy"><span class="duration">21:31</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>GPT-6.3 Astra vs Fable 5.2 Made a Nuke Mod in Minecraft</strong>
+    <small>Roch Dev · 72K views</small>
+  </button>
+<button type="button" class="video" data-video="s9hMyRFQs24" data-title="GPT-6.3 Astra vs Opus 5.5 Made a Military Mod in Minecraft" data-channel="dev" data-views="52000">
+    <span class="thumbnail"><img src="assets/s9hMyRFQs24.webp" alt="" width="640" height="360" loading="lazy"><span class="duration">18:41</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>GPT-6.3 Astra vs Opus 5.5 Made a Military Mod in Minecraft</strong>
+    <small>Roch Dev · 52K views</small>
+  </button>
+<button type="button" class="video" data-video="tsIP3ZgTVKU" data-title="Gemini 4 Neon Made a Wither Storm Mod in Minecraft" data-channel="dev" data-views="4400">
+    <span class="thumbnail"><img src="assets/tsIP3ZgTVKU.webp" alt="" width="640" height="360" loading="lazy"><span class="duration">14:55</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>Gemini 4 Neon Made a Wither Storm Mod in Minecraft</strong>
+    <small>Roch Dev · 4.4K views</small>
+  </button>
+<button type="button" class="video" data-video="_Jsq6kHI4KA" data-title="Fable 5.2 Added Destoroyah &amp; Burning Godzilla to Minecraft" data-channel="dev" data-views="11000">
+    <span class="thumbnail"><img src="assets/_Jsq6kHI4KA.webp" alt="" width="640" height="360" loading="lazy"><span class="duration">17:40</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>Fable 5.2 Added Destoroyah &amp; Burning Godzilla to Minecraft</strong>
+    <small>Roch Dev · 11K views</small>
+  </button>
+<button type="button" class="video" data-video="8Cx47o_HLic" data-title="Opus 5.5 vs Gemini 4 Neon Made a Superman Mod in Minecraft" data-channel="dev" data-views="10000">
+    <span class="thumbnail"><img src="assets/8Cx47o_HLic.webp" alt="" width="640" height="360" loading="lazy"><span class="duration">23:44</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>Opus 5.5 vs Gemini 4 Neon Made a Superman Mod in Minecraft</strong>
+    <small>Roch Dev · 10K views</small>
+  </button>
+<button type="button" class="video" data-video="CiDkzaxd4AE" data-title="Gemini 4 Neon Made a Teen Titans Mod in Minecraft" data-channel="dev" data-views="6500">
+    <span class="thumbnail"><img src="assets/CiDkzaxd4AE.webp" alt="" width="640" height="360" loading="lazy"><span class="duration">17:35</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>Gemini 4 Neon Made a Teen Titans Mod in Minecraft</strong>
+    <small>Roch Dev · 6.5K views</small>
+  </button>
+<button type="button" class="video" data-video="uk_mqoGHSc8" data-title="Gemini 4 NEON Made a Titans Mod in Minecraft" data-channel="dev" data-views="6100">
+    <span class="thumbnail"><img src="assets/uk_mqoGHSc8.webp" alt="" width="640" height="360" loading="lazy"><span class="duration">10:31</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>Gemini 4 NEON Made a Titans Mod in Minecraft</strong>
+    <small>Roch Dev · 6.1K views</small>
+  </button>
+<button type="button" class="video" data-video="HOLkOvr7X1U" data-title="Fable 5.2 Updated My Symbiote Mod in Minecraft" data-channel="dev" data-views="7800">
+    <span class="thumbnail"><img src="assets/HOLkOvr7X1U.webp" alt="" width="640" height="360" loading="lazy"><span class="duration">11:38</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>Fable 5.2 Updated My Symbiote Mod in Minecraft</strong>
+    <small>Roch Dev · 7.8K views</small>
+  </button>
+<button type="button" class="video" data-video="rJRwQhiBSnM" data-title="Fable 5.2 Made a Godzilla Earth Mod in Minecraft" data-channel="dev" data-views="11000">
+    <span class="thumbnail"><img src="assets/rJRwQhiBSnM.webp" alt="" width="640" height="360" loading="lazy"><span class="duration">12:21</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>Fable 5.2 Made a Godzilla Earth Mod in Minecraft</strong>
+    <small>Roch Dev · 11K views</small>
+  </button>
+<button type="button" class="video" data-video="-ugCWT3ltGE" data-title="Fable 5.2 Added Ben 10 Alien Force to Minecraft" data-channel="dev" data-views="22000">
+    <span class="thumbnail"><img src="assets/-ugCWT3ltGE.webp" alt="" width="640" height="360" loading="lazy"><span class="duration">14:13</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>Fable 5.2 Added Ben 10 Alien Force to Minecraft</strong>
+    <small>Roch Dev · 22K views</small>
+  </button>
+<button type="button" class="video" data-video="n7rNOSXXsNE" data-title="Fable 5.2 Made an Avatar: The Last Airbender Mod in Minecraft" data-channel="dev" data-views="8800">
+    <span class="thumbnail"><img src="assets/n7rNOSXXsNE.webp" alt="" width="640" height="360" loading="lazy"><span class="duration">12:03</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>Fable 5.2 Made an Avatar: The Last Airbender Mod in Minecraft</strong>
+    <small>Roch Dev · 8.8K views</small>
+  </button>
+<button type="button" class="video" data-video="OI_fV3D4kaI" data-title="Fable 5.2 Made a How to Train Your Dragon Mod in Minecraft" data-channel="dev" data-views="4800">
+    <span class="thumbnail"><img src="assets/OI_fV3D4kaI.webp" alt="" width="640" height="360" loading="lazy"><span class="duration">17:04</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>Fable 5.2 Made a How to Train Your Dragon Mod in Minecraft</strong>
+    <small>Roch Dev · 4.8K views</small>
+  </button>
+<button type="button" class="video" data-video="Und-bGSJ0-A" data-title="Gemini 4 Carbon vs Opus 5.5 Make a Spider-Man Mod" data-channel="dev" data-views="17000">
+    <span class="thumbnail"><img src="assets/Und-bGSJ0-A.webp" alt="" width="640" height="360" loading="lazy"><span class="duration">29:59</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>Gemini 4 Carbon vs Opus 5.5 Make a Spider-Man Mod</strong>
+    <small>Roch Dev · 17K views</small>
+  </button>
+<button type="button" class="video" data-video="fr1Tm7OG60U" data-title="Gemini 4 Neon + GPT-6.2 Astra Made a Dragon Mod" data-channel="dev" data-views="6400">
+    <span class="thumbnail"><img src="assets/fr1Tm7OG60U.webp" alt="" width="640" height="360" loading="lazy"><span class="duration">22:43</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>Gemini 4 Neon + GPT-6.2 Astra Made a Dragon Mod</strong>
+    <small>Roch Dev · 6.4K views</small>
+  </button>
+<button type="button" class="video" data-video="noWmtihjeLI" data-title="Fable 5.2 Made a Shin Godzilla Mod in Minecraft" data-channel="dev" data-views="25000">
+    <span class="thumbnail"><img src="assets/noWmtihjeLI.webp" alt="" width="640" height="360" loading="lazy"><span class="duration">17:10</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>Fable 5.2 Made a Shin Godzilla Mod in Minecraft</strong>
+    <small>Roch Dev · 25K views</small>
+  </button>
+<button type="button" class="video" data-video="Tj4f9nLfKkw" data-title="GPT-6.2 Astra vs Gemini 4 Neon Make a Nuke Mod" data-channel="dev" data-views="88000">
+    <span class="thumbnail"><img src="assets/Tj4f9nLfKkw.webp" alt="" width="640" height="360" loading="lazy"><span class="duration">15:56</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>GPT-6.2 Astra vs Gemini 4 Neon Make a Nuke Mod</strong>
+    <small>Roch Dev · 88K views</small>
+  </button>
+<button type="button" class="video" data-video="rP2LmxPRy_g" data-title="Gemini 4 Neon vs Opus 5.5 Make a Fantastic Four Mod" data-channel="dev" data-views="46000">
+    <span class="thumbnail"><img src="assets/rP2LmxPRy_g.webp" alt="" width="640" height="360" loading="lazy"><span class="duration">24:02</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>Gemini 4 Neon vs Opus 5.5 Make a Fantastic Four Mod</strong>
+    <small>Roch Dev · 46K views</small>
+  </button>
+<button type="button" class="video" data-video="QzqKFFHv_54" data-title="GPT-6.2 Astra vs Fable 5.2 Make a Symbiote Mod" data-channel="dev" data-views="49000">
+    <span class="thumbnail"><img src="assets/QzqKFFHv_54.webp" alt="" width="640" height="360" loading="lazy"><span class="duration">14:30</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>GPT-6.2 Astra vs Fable 5.2 Make a Symbiote Mod</strong>
+    <small>Roch Dev · 49K views</small>
+  </button>
+<button type="button" class="video" data-video="Cr4yAlZWsi8" data-title="Claude Makes a Dinosaur Mod From Scratch" data-channel="dev" data-views="15000">
+    <span class="thumbnail"><img src="assets/Cr4yAlZWsi8.webp" alt="" width="640" height="360" loading="lazy"><span class="duration">17:51</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>Claude Makes a Dinosaur Mod From Scratch</strong>
+    <small>Roch Dev · 15K views</small>
+  </button>
+<button type="button" class="video" data-video="HU4T0Hv8Ofs" data-title="I Made AI Port Forge Mods to Fabric and NeoForge" data-channel="dev" data-views="5800">
+    <span class="thumbnail"><img src="assets/HU4T0Hv8Ofs.webp" alt="" width="640" height="360" loading="lazy"><span class="duration">5:36</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>I Made AI Port Forge Mods to Fabric and NeoForge</strong>
+    <small>Roch Dev · 5.8K views</small>
+  </button>
+<button type="button" class="video" data-video="o6HeFUhwF8Y" data-title="GPT-6.2 Astra vs Fable 5.2 Make an X Men Mod" data-channel="dev" data-views="23000">
+    <span class="thumbnail"><img src="assets/o6HeFUhwF8Y.webp" alt="" width="640" height="360" loading="lazy"><span class="duration">22:37</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>GPT-6.2 Astra vs Fable 5.2 Make an X Men Mod</strong>
+    <small>Roch Dev · 23K views</small>
+  </button>
+<button type="button" class="video" data-video="8E2jZtAjK2U" data-title="Fable 5.2 made an Infinity Stones mod" data-channel="dev" data-views="29000">
+    <span class="thumbnail"><img src="assets/8E2jZtAjK2U.webp" alt="" width="640" height="360" loading="lazy"><span class="duration">20:17</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>Fable 5.2 made an Infinity Stones mod</strong>
+    <small>Roch Dev · 29K views</small>
+  </button>
+<button type="button" class="video" data-video="J75AEVIuBZg" data-title="I Asked AI to Make a Green Lantern Mod in Minecraft" data-channel="dev" data-views="12000">
+    <span class="thumbnail"><img src="assets/J75AEVIuBZg.webp" alt="" width="640" height="360" loading="lazy"><span class="duration">13:17</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>I Asked AI to Make a Green Lantern Mod in Minecraft</strong>
+    <small>Roch Dev · 12K views</small>
+  </button>
+<button type="button" class="video" data-video="F17FPaNAq1Y" data-title="Opus 5.5 remade Orespawn in Minecraft" data-channel="dev" data-views="62">
+    <span class="thumbnail"><img src="assets/F17FPaNAq1Y.jpg" alt="" width="640" height="360" loading="lazy"><span class="duration">14:05</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>Opus 5.5 remade Orespawn in Minecraft</strong>
+    <small>Roch Dev · 62 views</small>
+  </button>
+<button type="button" class="video" data-video="UBhhipB1zbk" data-title="Godzilla with MW2 Guns in Minecraft" data-channel="dev" data-views="127">
+    <span class="thumbnail"><img src="assets/UBhhipB1zbk.jpg" alt="" width="640" height="360" loading="lazy"><span class="duration">10:38</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>Godzilla with MW2 Guns in Minecraft</strong>
+    <small>Roch Dev · 127 views</small>
+  </button>
+<button type="button" class="video" data-video="nkfovvlNsGM" data-title="GPT-6.1 Sol vs Sonnet 5.5 make an Avengers Mod in Minecraft" data-channel="dev" data-views="5500">
+    <span class="thumbnail"><img src="assets/nkfovvlNsGM.jpg" alt="" width="640" height="360" loading="lazy"><span class="duration">15:44</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>GPT-6.1 Sol vs Sonnet 5.5 make an Avengers Mod in Minecraft</strong>
+    <small>Roch Dev · 5.5K views</small>
+  </button>
+<button type="button" class="video" data-video="VBJGu7E-M2w" data-title="I Spent 12 Hours Making Godzilla vs King Kong in Minecraft" data-channel="dev" data-views="3400">
+    <span class="thumbnail"><img src="assets/VBJGu7E-M2w.jpg" alt="" width="640" height="360" loading="lazy"><span class="duration">15:35</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>I Spent 12 Hours Making Godzilla vs King Kong in Minecraft</strong>
+    <small>Roch Dev · 3.4K views</small>
+  </button>
+<button type="button" class="video" data-video="GuESP_YUBMA" data-title="Claude makes the new Sift dimension!!" data-channel="dev" data-views="587">
+    <span class="thumbnail"><img src="assets/GuESP_YUBMA.jpg" alt="" width="640" height="360" loading="lazy"><span class="duration">7:47</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>Claude makes the new Sift dimension!!</strong>
+    <small>Roch Dev · 587 views</small>
+  </button>
+<button type="button" class="video" data-video="6_JzhF5BNbM" data-title="Which AI Makes the Scariest Minecraft Mutant Mod?" data-channel="dev" data-views="669">
+    <span class="thumbnail"><img src="assets/6_JzhF5BNbM.jpg" alt="" width="640" height="360" loading="lazy"><span class="duration">8:58</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>Which AI Makes the Scariest Minecraft Mutant Mod?</strong>
+    <small>Roch Dev · 669 views</small>
+  </button>
+<button type="button" class="video" data-video="s1SjxCsVBFY" data-title="Opus 5.5 makes a King Kong in Minecraft" data-channel="dev" data-views="2100">
+    <span class="thumbnail"><img src="assets/s1SjxCsVBFY.jpg" alt="" width="640" height="360" loading="lazy"><span class="duration">9:10</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>Opus 5.5 makes a King Kong in Minecraft</strong>
+    <small>Roch Dev · 2.1K views</small>
+  </button>
+<button type="button" class="video" data-video="-INoxrL9p7k" data-title="GPT-6 Astra updates the Nether" data-channel="dev" data-views="198">
+    <span class="thumbnail"><img src="assets/-INoxrL9p7k.jpg" alt="" width="640" height="360" loading="lazy"><span class="duration">11:18</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>GPT-6 Astra updates the Nether</strong>
+    <small>Roch Dev · 198 views</small>
+  </button>
+<button type="button" class="video" data-video="oCKHqCrc8io" data-title="I Asked GPT6 Astra to Make a Minecraft Boss… Then Fought It" data-channel="dev" data-views="198">
+    <span class="thumbnail"><img src="assets/oCKHqCrc8io.jpg" alt="" width="640" height="360" loading="lazy"><span class="duration">6:34</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>I Asked GPT6 Astra to Make a Minecraft Boss… Then Fought It</strong>
+    <small>Roch Dev · 198 views</small>
+  </button>
+<button type="button" class="video" data-video="ECdfQnimmB8" data-title="Can AI make a Spiderman Mod? (Fable 5, Opus 5, 5.6 SOL, Kim K3)" data-channel="dev" data-views="94">
+    <span class="thumbnail"><img src="assets/ECdfQnimmB8.jpg" alt="" width="640" height="360" loading="lazy"><span class="duration">11:30</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>Can AI make a Spiderman Mod? (Fable 5, Opus 5, 5.6 SOL, Kim K3)</strong>
+    <small>Roch Dev · 94 views</small>
+  </button>
+<button type="button" class="video" data-video="e8fJFPBu4BU" data-title="Claude Fable 5 vs Kimi K3: Can AI make an Odyssey Mod in Minecraft from Scratch" data-channel="dev" data-views="119">
+    <span class="thumbnail"><img src="assets/e8fJFPBu4BU.jpg" alt="" width="640" height="360" loading="lazy"><span class="duration">12:09</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>Claude Fable 5 vs Kimi K3: Can AI make an Odyssey Mod in Minecraft from Scratch</strong>
+    <small>Roch Dev · 119 views</small>
+  </button>
+<button type="button" class="video" data-video="R0pbkAAPBjI" data-title="Can Fable 5 make a Godzilla Mod?" data-channel="dev" data-views="183">
+    <span class="thumbnail"><img src="assets/R0pbkAAPBjI.jpg" alt="" width="640" height="360" loading="lazy"><span class="duration">19:15</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>Can Fable 5 make a Godzilla Mod?</strong>
+    <small>Roch Dev · 183 views</small>
+  </button>
+<button type="button" class="video" data-video="sV86bS449U4" data-title="Claude Fable 5 vs ChatGPT 5.6 SOL: Make a Minecraft Dragon Mod Scratch" data-channel="dev" data-views="488">
+    <span class="thumbnail"><img src="assets/sV86bS449U4.jpg" alt="" width="640" height="360" loading="lazy"><span class="duration">17:52</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>Claude Fable 5 vs ChatGPT 5.6 SOL: Make a Minecraft Dragon Mod Scratch</strong>
+    <small>Roch Dev · 488 views</small>
+  </button>
+<button type="button" class="video" data-video="iaJdap7-SzY" data-title="AMD PBO overclocking made easy" data-channel="tech" data-views="402">
+    <span class="thumbnail"><img src="assets/iaJdap7-SzY.webp" alt="" width="640" height="360" loading="lazy"><span class="duration">6:54</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>AMD PBO overclocking made easy</strong>
+    <small>Mateo PC Tech · 402 views</small>
+  </button>
+<button type="button" class="video" data-video="SMO_uETkoMA" data-title="The Hidden Microcode Fix That Unlocks Free CPU Performance" data-channel="tech" data-views="2200">
+    <span class="thumbnail"><img src="assets/SMO_uETkoMA.webp" alt="" width="640" height="360" loading="lazy"><span class="duration">4:14</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>The Hidden Microcode Fix That Unlocks Free CPU Performance</strong>
+    <small>Mateo PC Tech · 2.2K views</small>
+  </button>
+<button type="button" class="video" data-video="Y_LyV5yntRw" data-title="I Built a Tool to Unlock Hidden GPU Overclocking Features (XBAR, NVVDD, MSVDD, OCP)" data-channel="tech" data-views="2700">
+    <span class="thumbnail"><img src="assets/Y_LyV5yntRw.webp" alt="" width="640" height="360" loading="lazy"><span class="duration">11:18</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>I Built a Tool to Unlock Hidden GPU Overclocking Features (XBAR, NVVDD, MSVDD, OCP)</strong>
+    <small>Mateo PC Tech · 2.7K views</small>
+  </button>
+<button type="button" class="video" data-video="hdpQ-GmqSig" data-title="Z790MPOWER Review: Is This the Best Cheap Intel Board in 2026?" data-channel="tech" data-views="799">
+    <span class="thumbnail"><img src="assets/hdpQ-GmqSig.webp" alt="" width="640" height="360" loading="lazy"><span class="duration">9:45</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>Z790MPOWER Review: Is This the Best Cheap Intel Board in 2026?</strong>
+    <small>Mateo PC Tech · 799 views</small>
+  </button>
+<button type="button" class="video" data-video="sUQT340JaPU" data-title="How to Overclock your intel CPU on a ASUS motherboard (14900KS, Z790 Apex, Bios Settings)" data-channel="tech" data-views="698">
+    <span class="thumbnail"><img src="assets/sUQT340JaPU.webp" alt="" width="640" height="360" loading="lazy"><span class="duration">19:06</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>How to Overclock your intel CPU on a ASUS motherboard (14900KS, Z790 Apex, Bios Settings)</strong>
+    <small>Mateo PC Tech · 698 views</small>
+  </button>
+<button type="button" class="video" data-video="Rk30ef162tY" data-title="How to update ASUS Bios (Z790,Z690)" data-channel="tech" data-views="904">
+    <span class="thumbnail"><img src="assets/Rk30ef162tY.webp" alt="" width="640" height="360" loading="lazy"><span class="duration">2:57</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>How to update ASUS Bios (Z790,Z690)</strong>
+    <small>Mateo PC Tech · 904 views</small>
+  </button>
+<button type="button" class="video" data-video="7gl2RHedXJE" data-title="How to Overclock your Intel CPU on z790/z690 (14900k, MSI)" data-channel="tech" data-views="2800">
+    <span class="thumbnail"><img src="assets/7gl2RHedXJE.webp" alt="" width="640" height="360" loading="lazy"><span class="duration">18:05</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>How to Overclock your Intel CPU on z790/z690 (14900k, MSI)</strong>
+    <small>Mateo PC Tech · 2.8K views</small>
+  </button>
+<button type="button" class="video" data-video="PUqILitzF68" data-title="How to Overclock DDR4 on z790/z690 ( MSI bios , Samsung b-die,14900k,Full Guide)" data-channel="tech" data-views="482">
+    <span class="thumbnail"><img src="assets/PUqILitzF68.webp" alt="" width="640" height="360" loading="lazy"><span class="duration">15:12</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>How to Overclock DDR4 on z790/z690 ( MSI bios , Samsung b-die,14900k,Full Guide)</strong>
+    <small>Mateo PC Tech · 482 views</small>
+  </button>
+<button type="button" class="video" data-video="_N7rpsEE8i0" data-title="How to setup your CPU and RAM on MSI Z790/Z690 (14900k, Bios Settings, xmp, Cores)" data-channel="tech" data-views="1200">
+    <span class="thumbnail"><img src="assets/_N7rpsEE8i0.webp" alt="" width="640" height="360" loading="lazy"><span class="duration">17:19</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>How to setup your CPU and RAM on MSI Z790/Z690 (14900k, Bios Settings, xmp, Cores)</strong>
+    <small>Mateo PC Tech · 1.2K views</small>
+  </button>
+<button type="button" class="video" data-video="CmHM7UO7ND0" data-title="Best Budget DDR5 for Gaming 2026 | Overclocked to 8800MHz (oem hynix, green pcb)" data-channel="tech" data-views="304">
+    <span class="thumbnail"><img src="assets/CmHM7UO7ND0.webp" alt="" width="640" height="360" loading="lazy"><span class="duration">6:27</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>Best Budget DDR5 for Gaming 2026 | Overclocked to 8800MHz (oem hynix, green pcb)</strong>
+    <small>Mateo PC Tech · 304 views</small>
+  </button>
+<button type="button" class="video" data-video="QslS_nHJFwg" data-title="SMT on or off 9850x3d" data-channel="tech" data-views="644">
+    <span class="thumbnail"><img src="assets/QslS_nHJFwg.webp" alt="" width="640" height="360" loading="lazy"><span class="duration">4:03</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>SMT on or off 9850x3d</strong>
+    <small>Mateo PC Tech · 644 views</small>
+  </button>
+<button type="button" class="video" data-video="AcMS4r7ZbbU" data-title="270k vs 14900KS  MAX OC Benchmarks" data-channel="tech" data-views="2100">
+    <span class="thumbnail"><img src="assets/AcMS4r7ZbbU.webp" alt="" width="640" height="360" loading="lazy"><span class="duration">5:32</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>270k vs 14900KS  MAX OC Benchmarks</strong>
+    <small>Mateo PC Tech · 2.1K views</small>
+  </button>
+<button type="button" class="video" data-video="otFHvD-ZzPk" data-title="270k Plus Stock VS MAX OC" data-channel="tech" data-views="967">
+    <span class="thumbnail"><img src="assets/otFHvD-ZzPk.webp" alt="" width="640" height="360" loading="lazy"><span class="duration">5:07</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>270k Plus Stock VS MAX OC</strong>
+    <small>Mateo PC Tech · 967 views</small>
+  </button>
+<button type="button" class="video" data-video="SA0cyyy7nOU" data-title="Hyper Threading and Ecores on or off?" data-channel="tech" data-views="1000">
+    <span class="thumbnail"><img src="assets/SA0cyyy7nOU.webp" alt="" width="640" height="360" loading="lazy"><span class="duration">3:49</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>Hyper Threading and Ecores on or off?</strong>
+    <small>Mateo PC Tech · 1K views</small>
+  </button>
+<button type="button" class="video" data-video="ArKzF_n7gRY" data-title="285K 8600CL36 Rainbow Six Siege Benchmark | 1920x1080 Low | 5070 ti" data-channel="tech" data-views="255">
+    <span class="thumbnail"><img src="assets/ArKzF_n7gRY.webp" alt="" width="640" height="360" loading="lazy"><span class="duration">1:49</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>285K 8600CL36 Rainbow Six Siege Benchmark | 1920x1080 Low | 5070 ti</strong>
+    <small>Mateo PC Tech · 255 views</small>
+  </button>
+<button type="button" class="video" data-video="ihOyJdhY97U" data-title="285K 8600CL36 Marvel Rivals Benchmark | 1920x1080 Low | 5070 ti" data-channel="tech" data-views="103">
+    <span class="thumbnail"><img src="assets/ihOyJdhY97U.webp" alt="" width="640" height="360" loading="lazy"><span class="duration">2:19</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>285K 8600CL36 Marvel Rivals Benchmark | 1920x1080 Low | 5070 ti</strong>
+    <small>Mateo PC Tech · 103 views</small>
+  </button>
+<button type="button" class="video" data-video="d99r_I0-7lY" data-title="285K 8600CL36 CS2 BENCHMARK | 1920x1080 low | 5070 ti" data-channel="tech" data-views="116">
+    <span class="thumbnail"><img src="assets/d99r_I0-7lY.webp" alt="" width="640" height="360" loading="lazy"><span class="duration">2:34</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>285K 8600CL36 CS2 BENCHMARK | 1920x1080 low | 5070 ti</strong>
+    <small>Mateo PC Tech · 116 views</small>
+  </button>
+<button type="button" class="video" data-video="jNs4Noj9Wrw" data-title="9850x3d 32gb vs 64gb (Single Rank vs Dual Rank, A-die)" data-channel="tech" data-views="59">
+    <span class="thumbnail"><img src="assets/jNs4Noj9Wrw.webp" alt="" width="640" height="360" loading="lazy"><span class="duration">1:51</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>9850x3d 32gb vs 64gb (Single Rank vs Dual Rank, A-die)</strong>
+    <small>Mateo PC Tech · 59 views</small>
+  </button>
+<button type="button" class="video" data-video="f1jKsR65c2o" data-title="9850X3D Overclocking results (8000mhz vs 6400mhz , 2200 fclk, A-die)" data-channel="tech" data-views="636">
+    <span class="thumbnail"><img src="assets/f1jKsR65c2o.webp" alt="" width="640" height="360" loading="lazy"><span class="duration">6:32</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>9850X3D Overclocking results (8000mhz vs 6400mhz , 2200 fclk, A-die)</strong>
+    <small>Mateo PC Tech · 636 views</small>
+  </button>
+<button type="button" class="video" data-video="uOVb9mCA6Yo" data-title="Best DDR4 RAM and MOTHERBOARD! (Samsung B Die, Acer Predator Vesta RGB 32GB, MSI PRO Z790-P)" data-channel="tech" data-views="319">
+    <span class="thumbnail"><img src="assets/uOVb9mCA6Yo.webp" alt="" width="640" height="360" loading="lazy"><span class="duration">3:58</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>Best DDR4 RAM and MOTHERBOARD! (Samsung B Die, Acer Predator Vesta RGB 32GB, MSI PRO Z790-P)</strong>
+    <small>Mateo PC Tech · 319 views</small>
+  </button>
+<button type="button" class="video" data-video="WjWoug_gDnI" data-title="How to update Gigabyte Bios (Q-FLASH, Z790,Z690)" data-channel="tech" data-views="451">
+    <span class="thumbnail"><img src="assets/WjWoug_gDnI.webp" alt="" width="640" height="360" loading="lazy"><span class="duration">1:46</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>How to update Gigabyte Bios (Q-FLASH, Z790,Z690)</strong>
+    <small>Mateo PC Tech · 451 views</small>
+  </button>
+<button type="button" class="video" data-video="uA-R5tOKZgA" data-title="How to update MSI bios (M-FLASH, Z790,Z690)" data-channel="tech" data-views="333">
+    <span class="thumbnail"><img src="assets/uA-R5tOKZgA.webp" alt="" width="640" height="360" loading="lazy"><span class="duration">1:35</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>How to update MSI bios (M-FLASH, Z790,Z690)</strong>
+    <small>Mateo PC Tech · 333 views</small>
+  </button>
+<button type="button" class="video" data-video="tao_QEXEk-k" data-title="Ram Cooling (DDR5)" data-channel="tech" data-views="1800">
+    <span class="thumbnail"><img src="assets/tao_QEXEk-k.webp" alt="" width="640" height="360" loading="lazy"><span class="duration">2:58</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>Ram Cooling (DDR5)</strong>
+    <small>Mateo PC Tech · 1.8K views</small>
+  </button>
+<button type="button" class="video" data-video="0BLVlb-vEzM" data-title="Thermal Grizzly Lapping Tool and Contact Frame results (14900k)" data-channel="tech" data-views="4400">
+    <span class="thumbnail"><img src="assets/0BLVlb-vEzM.webp" alt="" width="640" height="360" loading="lazy"><span class="duration">5:40</span><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
+    <strong>Thermal Grizzly Lapping Tool and Contact Frame results (14900k)</strong>
+    <small>Mateo PC Tech · 4.4K views</small>
+  </button></div>
+  <button type="button" class="btn ghost" id="more" hidden>Show more <svg aria-hidden="true" class="icon chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" /></svg></button>
+  <p class="disclosure">Selected uploads from both channels. View counts reflect snapshots from October and December 2026.</p>
+</section></main>
+  <footer><div class="wrap">
+  <div class="footer-links">
+    <a class="brand" href="index.html" aria-label="Roch home"><img src="assets/roch.svg" width="42" height="35" alt="">ROCH</a>
+    <div class="socials"><a class="social" href="https://x.com/1xroch" target="_blank" rel="noopener noreferrer" aria-label="X" title="X"><svg aria-hidden="true" class="icon brand-x" viewBox="0 0 24 24"><path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z" fill="currentColor" stroke="none"/></svg></a><a class="social" href="https://github.com/1xroch" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><svg aria-hidden="true" class="icon brand-github" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" fill="currentColor" stroke="none"/></svg></a><a class="social" href="https://www.curseforge.com/members/1xroch/projects" target="_blank" rel="noopener noreferrer" aria-label="CurseForge" title="CurseForge"><svg aria-hidden="true" class="icon brand-curseforge" viewBox="0 0 24 24"><path d="M18.326 9.2145S23.2261 8.4418 24 6.1882h-7.5066V4.4H0l2.0318 2.3576V9.173s5.1267-.2665 7.1098 1.2372c2.7146 2.516-3.053 5.917-3.053 5.917L5.0995 19.6c1.5465-1.4726 4.494-3.3775 9.8983-3.2857-2.0565.65-4.1245 1.6651-5.7344 3.2857h10.9248l-1.0288-3.2726s-7.918-4.6688-.8336-7.1127z" fill="currentColor" stroke="none"/></svg></a></div>
+    <a href="https://mateopctech.com/" target="_blank" rel="noopener noreferrer">MateoPCTech.com <svg aria-hidden="true" class="icon arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" />  <path d="M7 17 17 7" /></svg></a>
+    <a href="https://www.skool.com/prompt-to-mod-2085/about" target="_blank" rel="noopener noreferrer">Skool <svg aria-hidden="true" class="icon arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" />  <path d="M7 17 17 7" /></svg></a>
+    <a href="#home">Back to top <svg aria-hidden="true" class="icon arrow-up" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7" />  <path d="M12 19V5" /></svg></a>
+  </div>
+  <div class="fineprint"><span>© 2026 Roch</span><span>Unofficial Minecraft projects. Not affiliated with Mojang or Microsoft.</span></div>
+</div></footer>
+  <dialog id="player" aria-labelledby="video-name">
+    <div class="dialog-bar"><h2 id="video-name">Watch video</h2><button type="button" data-close class="circle" aria-label="Close"><svg aria-hidden="true" class="icon x" viewBox="0 0 24 24"><path d="M18 6 6 18" />  <path d="m6 6 12 12" /></svg></button></div>
+    <div id="frame"></div>
+    <a class="link" id="watch-on-youtube" target="_blank" rel="noopener noreferrer">Watch on YouTube <svg aria-hidden="true" class="icon arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" />  <path d="M7 17 17 7" /></svg></a>
+  </dialog>
+</body>
+</html>
